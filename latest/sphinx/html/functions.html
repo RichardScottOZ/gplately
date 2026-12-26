@@ -6,22 +6,22 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Functions &mdash; gplately 2.0.0 documentation</title>
+  <title>Functions &mdash; gplately 1.3.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
     <link rel="shortcut icon" href="_static/favicon.ico"/>
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=51b770b3"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/documentation_options.js?v=1f29e9d3"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="gplately.reconstruct_grid" href="generated/gplately.reconstruct_grid.html" />
-    <link rel="prev" title="gplately.SeafloorGrid" href="generated/gplately.SeafloorGrid.html" /> 
+    <link rel="next" title="gplately.generate_paleobathymetry_grids" href="generated/gplately.generate_paleobathymetry_grids.html" />
+    <link rel="prev" title="gplately.IsochronSeafloorGrid" href="generated/gplately.IsochronSeafloorGrid.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -56,12 +56,29 @@
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="api.html">Main Classes</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Functions</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#paleobathymetry">Paleobathymetry</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.generate_paleobathymetry_grids.html">gplately.generate_paleobathymetry_grids</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.age_to_basement_depth.html">gplately.age_to_basement_depth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.AGE_DEPTH_MODELS.html">gplately.AGE_DEPTH_MODELS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.generate_passive_margin_distance_grids.html">gplately.generate_passive_margin_distance_grids</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.PRESENT_DAY_PASSIVE_MARGINS_FILENAME.html">gplately.PRESENT_DAY_PASSIVE_MARGINS_FILENAME</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.generate_continent_contours.html">gplately.generate_continent_contours</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.generate_passive_margins.html">gplately.generate_passive_margins</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.continent_contouring_buffer_and_gap_ramp.html">gplately.continent_contouring_buffer_and_gap_ramp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.generate_sediment_thickness_grids.html">gplately.generate_sediment_thickness_grids</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.dutkiewicz_2017_sediment_thickness.html">gplately.dutkiewicz_2017_sediment_thickness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.DUTKIEWICZ_2017_SEDIMENT_THICKNESS_CONSTANTS.html">gplately.DUTKIEWICZ_2017_SEDIMENT_THICKNESS_CONSTANTS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.sediment_isostatic_correction.html">gplately.sediment_isostatic_correction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.add_sediment_to_basement_depth.html">gplately.add_sediment_to_basement_depth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.merge_pybacktrack_paleobathymetry.html">gplately.merge_pybacktrack_paleobathymetry</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="#reconstruction">Reconstruction</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="generated/gplately.reconstruct_grid.html">gplately.reconstruct_grid</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/gplately.reconstruct_points.html">gplately.reconstruct_points</a></li>
-<li class="toctree-l3"><a class="reference internal" href="generated/gplately.reconstruct_points_impl.html">gplately.reconstruct_points_impl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.reconstruct_points_with_model_files.html">gplately.reconstruct_points_with_model_files</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/gplately.reverse_reconstruct_points.html">gplately.reverse_reconstruct_points</a></li>
-<li class="toctree-l3"><a class="reference internal" href="generated/gplately.reverse_reconstruct_points_impl.html">gplately.reverse_reconstruct_points_impl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.reverse_reconstruct_points_with_model_files.html">gplately.reverse_reconstruct_points_with_model_files</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="#resolve-topologies">Resolve Topologies</a><ul>
@@ -71,15 +88,22 @@
 <li class="toctree-l3"><a class="reference internal" href="generated/gplately.resolve_topological_snapshot_into_features.html">gplately.resolve_topological_snapshot_into_features</a></li>
 </ul>
 </li>
+<li class="toctree-l2"><a class="reference internal" href="#colour-maps">Colour Maps</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.plot.get_age_grid_cmap.html">gplately.plot.get_age_grid_cmap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.plot.get_spreading_rate_cmap.html">gplately.plot.get_spreading_rate_cmap</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.plot.get_topo_cmap.html">gplately.plot.get_topo_cmap</a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="#miscellaneous">Miscellaneous</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="generated/gplately.auxiliary.html">gplately.auxiliary</a></li>
-<li class="toctree-l3"><a class="reference internal" href="generated/gplately.read_netcdf_grid.html">gplately.read_netcdf_grid</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/gplately.ridge_spreading_rate.html">gplately.ridge_spreading_rate</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generated/gplately.subduction_convergence.html">gplately.subduction_convergence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/gplately.load_feature_collection.html">gplately.load_feature_collection</a></li>
 </ul>
 </li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="filters_and_transformers.html">Filters And Transformers</a></li>
 <li class="toctree-l1"><a class="reference internal" href="secondaries.html">Other Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="plate_models.html">Plate Models</a></li>
 </ul>
@@ -113,13 +137,84 @@
 <p>This page lists the assorted functions of the GPlately Python package.</p>
 <nav class="contents local" id="contents">
 <ul class="simple">
-<li><p><a class="reference internal" href="#reconstruction" id="id1">Reconstruction</a></p></li>
-<li><p><a class="reference internal" href="#resolve-topologies" id="id2">Resolve Topologies</a></p></li>
-<li><p><a class="reference internal" href="#miscellaneous" id="id3">Miscellaneous</a></p></li>
+<li><p><a class="reference internal" href="#paleobathymetry" id="id1">Paleobathymetry</a></p></li>
+<li><p><a class="reference internal" href="#reconstruction" id="id2">Reconstruction</a></p></li>
+<li><p><a class="reference internal" href="#resolve-topologies" id="id3">Resolve Topologies</a></p></li>
+<li><p><a class="reference internal" href="#colour-maps" id="id4">Colour Maps</a></p></li>
+<li><p><a class="reference internal" href="#miscellaneous" id="id5">Miscellaneous</a></p></li>
 </ul>
 </nav>
+<section id="paleobathymetry">
+<h2><a class="toc-backref" href="#id1" role="doc-backlink">Paleobathymetry</a><a class="headerlink" href="#paleobathymetry" title="Link to this heading"></a></h2>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.generate_paleobathymetry_grids.html#gplately.generate_paleobathymetry_grids" title="gplately.generate_paleobathymetry_grids"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.generate_paleobathymetry_grids</span></code></a></p></td>
+<td><p>Generate paleobathymetry grids from seafloor-age grids (Steps 1-4, optionally 5).</p></td>
+</tr>
+</tbody>
+</table>
+<p>Step 1 – seafloor age to basement depth:</p>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.age_to_basement_depth.html#gplately.age_to_basement_depth" title="gplately.age_to_basement_depth"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.age_to_basement_depth</span></code></a></p></td>
+<td><p>Convert seafloor age to depth-to-basement using a thermal subsidence model.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.AGE_DEPTH_MODELS.html#gplately.AGE_DEPTH_MODELS" title="gplately.AGE_DEPTH_MODELS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.AGE_DEPTH_MODELS</span></code></a></p></td>
+<td><p>The four published thermal-subsidence (age -&gt; basement depth) models, by the names <a class="reference internal" href="generated/gplately.age_to_basement_depth.html#gplately.age_to_basement_depth" title="gplately.age_to_basement_depth"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.age_to_basement_depth()</span></code></a>'s <cite>model</cite> takes (it also accepts some other spellings, such as <code class="docutils literal notranslate"><span class="pre">&quot;parsons&quot;</span></code> for <code class="docutils literal notranslate"><span class="pre">&quot;parsons_sclater&quot;</span></code>).</p></td>
+</tr>
+</tbody>
+</table>
+<p>Step 2 – distance to the nearest passive continental margin:</p>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.generate_passive_margin_distance_grids.html#gplately.generate_passive_margin_distance_grids" title="gplately.generate_passive_margin_distance_grids"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.generate_passive_margin_distance_grids</span></code></a></p></td>
+<td><p>For each ocean point in each age grid, compute its lifetime-mean distance (km) to the nearest proximity feature (typically passive continental margins).</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.PRESENT_DAY_PASSIVE_MARGINS_FILENAME.html#gplately.PRESENT_DAY_PASSIVE_MARGINS_FILENAME" title="gplately.PRESENT_DAY_PASSIVE_MARGINS_FILENAME"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.PRESENT_DAY_PASSIVE_MARGINS_FILENAME</span></code></a></p></td>
+<td><p>The present-day passive-margin continent-ocean-boundary (COB) line segments that GPlately ships (Müller et al., 2016, made compatible with Zahirovic et al., 2022), as an absolute filename.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.generate_continent_contours.html#gplately.generate_continent_contours" title="gplately.generate_continent_contours"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.generate_continent_contours</span></code></a></p></td>
+<td><p>Dynamically contour continents through time.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.generate_passive_margins.html#gplately.generate_passive_margins" title="gplately.generate_passive_margins"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.generate_passive_margins</span></code></a></p></td>
+<td><p>Dynamically contour continents through time and split each contour into passive margins.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.continent_contouring_buffer_and_gap_ramp.html#gplately.continent_contouring_buffer_and_gap_ramp" title="gplately.continent_contouring_buffer_and_gap_ramp"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.continent_contouring_buffer_and_gap_ramp</span></code></a></p></td>
+<td><p>A buffer/gap distance that ramps down through Pangea's assembly, for deep-time runs.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Steps 3 and 4 – sediment thickness, and its isostatic correction:</p>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.generate_sediment_thickness_grids.html#gplately.generate_sediment_thickness_grids" title="gplately.generate_sediment_thickness_grids"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.generate_sediment_thickness_grids</span></code></a></p></td>
+<td><p>Predict compacted sediment thickness by combining seafloor-age and distance-to-margin grids.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.dutkiewicz_2017_sediment_thickness.html#gplately.dutkiewicz_2017_sediment_thickness" title="gplately.dutkiewicz_2017_sediment_thickness"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.dutkiewicz_2017_sediment_thickness</span></code></a></p></td>
+<td><p>Predict compacted sediment thickness from seafloor age and distance to a passive margin.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.DUTKIEWICZ_2017_SEDIMENT_THICKNESS_CONSTANTS.html#gplately.DUTKIEWICZ_2017_SEDIMENT_THICKNESS_CONSTANTS" title="gplately.DUTKIEWICZ_2017_SEDIMENT_THICKNESS_CONSTANTS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.DUTKIEWICZ_2017_SEDIMENT_THICKNESS_CONSTANTS</span></code></a></p></td>
+<td><p>The published constants of the Dutkiewicz et al. (2017) relationship between seafloor age, distance to the nearest passive continental margin, and compacted sediment thickness, which <a class="reference internal" href="generated/gplately.dutkiewicz_2017_sediment_thickness.html#gplately.dutkiewicz_2017_sediment_thickness" title="gplately.dutkiewicz_2017_sediment_thickness"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.dutkiewicz_2017_sediment_thickness()</span></code></a> uses unless given others.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.sediment_isostatic_correction.html#gplately.sediment_isostatic_correction" title="gplately.sediment_isostatic_correction"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.sediment_isostatic_correction</span></code></a></p></td>
+<td><p>Isostatic correction (Sykes, 1996) for the seafloor depression caused by sediment load.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.add_sediment_to_basement_depth.html#gplately.add_sediment_to_basement_depth" title="gplately.add_sediment_to_basement_depth"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.add_sediment_to_basement_depth</span></code></a></p></td>
+<td><p>Combine basement depth and sediment thickness into isostatically-compensated paleobathymetry.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Step 5 – merging in pyBacktrack’s paleobathymetry:</p>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.merge_pybacktrack_paleobathymetry.html#gplately.merge_pybacktrack_paleobathymetry" title="gplately.merge_pybacktrack_paleobathymetry"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.merge_pybacktrack_paleobathymetry</span></code></a></p></td>
+<td><p>Compute pyBacktrack paleobathymetry and merge in <code class="docutils literal notranslate"><span class="pre">gplately</span></code>'s Steps 1-4 grids.</p></td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="reconstruction">
-<h2><a class="toc-backref" href="#id1" role="doc-backlink">Reconstruction</a><a class="headerlink" href="#reconstruction" title="Link to this heading"></a></h2>
+<h2><a class="toc-backref" href="#id2" role="doc-backlink">Reconstruction</a><a class="headerlink" href="#reconstruction" title="Link to this heading"></a></h2>
 <table class="autosummary longtable docutils align-default">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.reconstruct_grid.html#gplately.reconstruct_grid" title="gplately.reconstruct_grid"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.reconstruct_grid</span></code></a></p></td>
@@ -128,20 +223,20 @@
 <tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.reconstruct_points.html#gplately.reconstruct_points" title="gplately.reconstruct_points"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.reconstruct_points</span></code></a></p></td>
 <td><p>Reconstruct points to the given time(s).</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.reconstruct_points_impl.html#gplately.reconstruct_points_impl" title="gplately.reconstruct_points_impl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.reconstruct_points_impl</span></code></a></p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.reconstruct_points_with_model_files.html#gplately.reconstruct_points_with_model_files" title="gplately.reconstruct_points_with_model_files"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.reconstruct_points_with_model_files</span></code></a></p></td>
 <td><p>Similar to <a class="reference internal" href="generated/gplately.reconstruct_points.html#gplately.reconstruct_points" title="gplately.reconstruct_points"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.reconstruct_points()</span></code></a>.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.reverse_reconstruct_points.html#gplately.reverse_reconstruct_points" title="gplately.reverse_reconstruct_points"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.reverse_reconstruct_points</span></code></a></p></td>
 <td><p>Wrapper function to reverse reconstruct points with <a class="reference internal" href="generated/gplately.reconstruct_points.html#gplately.reconstruct_points" title="gplately.reconstruct_points"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.reconstruct_points()</span></code></a>.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.reverse_reconstruct_points_impl.html#gplately.reverse_reconstruct_points_impl" title="gplately.reverse_reconstruct_points_impl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.reverse_reconstruct_points_impl</span></code></a></p></td>
-<td><p>Wrapper function to reverse reconstruct points with <a class="reference internal" href="generated/gplately.reconstruct_points_impl.html#gplately.reconstruct_points_impl" title="gplately.reconstruct_points_impl"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.reconstruct_points_impl()</span></code></a>.</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.reverse_reconstruct_points_with_model_files.html#gplately.reverse_reconstruct_points_with_model_files" title="gplately.reverse_reconstruct_points_with_model_files"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.reverse_reconstruct_points_with_model_files</span></code></a></p></td>
+<td><p>Wrapper function to reverse reconstruct points with <a class="reference internal" href="generated/gplately.reconstruct_points_with_model_files.html#gplately.reconstruct_points_with_model_files" title="gplately.reconstruct_points_with_model_files"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.reconstruct_points_with_model_files()</span></code></a>.</p></td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="resolve-topologies">
-<h2><a class="toc-backref" href="#id2" role="doc-backlink">Resolve Topologies</a><a class="headerlink" href="#resolve-topologies" title="Link to this heading"></a></h2>
+<h2><a class="toc-backref" href="#id3" role="doc-backlink">Resolve Topologies</a><a class="headerlink" href="#resolve-topologies" title="Link to this heading"></a></h2>
 <table class="autosummary longtable docutils align-default">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.resolve_topologies.html#gplately.resolve_topologies" title="gplately.resolve_topologies"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.resolve_topologies</span></code></a></p></td>
@@ -159,21 +254,37 @@
 </tbody>
 </table>
 </section>
+<section id="colour-maps">
+<h2><a class="toc-backref" href="#id4" role="doc-backlink">Colour Maps</a><a class="headerlink" href="#colour-maps" title="Link to this heading"></a></h2>
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.plot.get_age_grid_cmap.html#gplately.plot.get_age_grid_cmap" title="gplately.plot.get_age_grid_cmap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.plot.get_age_grid_cmap</span></code></a></p></td>
+<td><p>Return a matplotlib colormap object from the GMT agegrid.cpt file.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.plot.get_spreading_rate_cmap.html#gplately.plot.get_spreading_rate_cmap" title="gplately.plot.get_spreading_rate_cmap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.plot.get_spreading_rate_cmap</span></code></a></p></td>
+<td><p>Return a matplotlib colormap object from the GMT spreading_full_rate.cpt file.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.plot.get_topo_cmap.html#gplately.plot.get_topo_cmap" title="gplately.plot.get_topo_cmap"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.plot.get_topo_cmap</span></code></a></p></td>
+<td><p>Return a LinearSegmentedColormap for topography/bathymetry(vmin=-10927, vmax=8726).</p></td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="miscellaneous">
-<h2><a class="toc-backref" href="#id3" role="doc-backlink">Miscellaneous</a><a class="headerlink" href="#miscellaneous" title="Link to this heading"></a></h2>
+<h2><a class="toc-backref" href="#id5" role="doc-backlink">Miscellaneous</a><a class="headerlink" href="#miscellaneous" title="Link to this heading"></a></h2>
 <table class="autosummary longtable docutils align-default">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.auxiliary.html#module-gplately.auxiliary" title="gplately.auxiliary"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.auxiliary</span></code></a></p></td>
-<td><p>A set of helper functions designed to streamline the use of GPlately’s functionalities, minimizing the coding effort required from users.</p></td>
+<td><p>A set of helper functions designed to streamline the use of GPlately's functionalities, minimizing the coding effort required from users.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.read_netcdf_grid.html#gplately.read_netcdf_grid" title="gplately.read_netcdf_grid"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.read_netcdf_grid</span></code></a></p></td>
-<td><p>Read grid data from a NetCDF (.nc) file.</p></td>
-</tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.ridge_spreading_rate.html#gplately.ridge_spreading_rate" title="gplately.ridge_spreading_rate"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.ridge_spreading_rate</span></code></a></p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.ridge_spreading_rate.html#gplately.ridge_spreading_rate" title="gplately.ridge_spreading_rate"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.ridge_spreading_rate</span></code></a></p></td>
 <td><p>Calculate the spreading rate of ridge segments (and other statistics like spreading obliquity, and ridge length/normals and left/right plates).</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.subduction_convergence.html#gplately.subduction_convergence" title="gplately.subduction_convergence"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.subduction_convergence</span></code></a></p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.subduction_convergence.html#gplately.subduction_convergence" title="gplately.subduction_convergence"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.subduction_convergence</span></code></a></p></td>
 <td><p>Find the convergence and absolute velocities sampled along trenches (subduction zones) at a particular geological time.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.load_feature_collection.html#gplately.load_feature_collection" title="gplately.load_feature_collection"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.load_feature_collection</span></code></a></p></td>
+<td><p>Load and return a <cite>pygplates.FeatureCollection</cite> object.</p></td>
 </tr>
 </tbody>
 </table>
@@ -184,14 +295,14 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="generated/gplately.SeafloorGrid.html" class="btn btn-neutral float-left" title="gplately.SeafloorGrid" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="generated/gplately.reconstruct_grid.html" class="btn btn-neutral float-right" title="gplately.reconstruct_grid" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="generated/gplately.IsochronSeafloorGrid.html" class="btn btn-neutral float-left" title="gplately.IsochronSeafloorGrid" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="generated/gplately.generate_paleobathymetry_grids.html" class="btn btn-neutral float-right" title="gplately.generate_paleobathymetry_grids" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2023-2025, The University of Sydney.</p>
+    <p>&#169; Copyright 2023-2026, The University of Sydney.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

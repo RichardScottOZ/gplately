@@ -6,22 +6,22 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Other Classes &mdash; gplately 2.0.0 documentation</title>
+  <title>Other Classes &mdash; gplately 1.3.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
     <link rel="shortcut icon" href="_static/favicon.ico"/>
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=51b770b3"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/documentation_options.js?v=1f29e9d3"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="gplately.PlateModel" href="generated/gplately.PlateModel.html" />
-    <link rel="prev" title="gplately.subduction_convergence" href="generated/gplately.subduction_convergence.html" /> 
+    <link rel="next" title="gplately.ContinentContouring" href="generated/gplately.ContinentContouring.html" />
+    <link rel="prev" title="Filters And Transformers" href="filters_and_transformers.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -56,7 +56,10 @@
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="api.html">Main Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="functions.html">Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="filters_and_transformers.html">Filters And Transformers</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Other Classes</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="generated/gplately.ContinentContouring.html">gplately.ContinentContouring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/gplately.ContouredContinent.html">gplately.ContouredContinent</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.PlateModel.html">gplately.PlateModel</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.PlateModelManager.html">gplately.PlateModelManager</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.PresentDayRasterManager.html">gplately.PresentDayRasterManager</a></li>
@@ -96,14 +99,20 @@
 <h1>Other Classes<a class="headerlink" href="#other-classes" title="Link to this heading"></a></h1>
 <table class="autosummary longtable docutils align-default">
 <tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.ContinentContouring.html#gplately.ContinentContouring" title="gplately.ContinentContouring"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.ContinentContouring</span></code></a></p></td>
+<td><p>Contour reconstructed continental polygons into continents, through time.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.ContouredContinent.html#gplately.ContouredContinent" title="gplately.ContouredContinent"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.ContouredContinent</span></code></a></p></td>
+<td><p>The contoured outline of a group of overlapping or abutting continental polygons.</p></td>
+</tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.PlateModel.html#gplately.PlateModel" title="gplately.PlateModel"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.PlateModel</span></code></a></p></td>
-<td><p>Download and manage files required for a plate reconstruction model.</p></td>
+<td><p>Download and manage files for a plate reconstruction model.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.PlateModelManager.html#gplately.PlateModelManager" title="gplately.PlateModelManager"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.PlateModelManager</span></code></a></p></td>
-<td><p>Manage a set of publicly available plate reconstruction models.</p></td>
+<td><p>Manage discovery and loading of plate reconstruction model metadata.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="generated/gplately.PresentDayRasterManager.html#gplately.PresentDayRasterManager" title="gplately.PresentDayRasterManager"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.PresentDayRasterManager</span></code></a></p></td>
-<td><p>Manage the present-day rasters.</p></td>
+<td><p>Manage present-day raster metadata retrieval and local raster access.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="generated/gplately.PlotEngine.html#gplately.PlotEngine" title="gplately.PlotEngine"><code class="xref py py-obj docutils literal notranslate"><span class="pre">gplately.PlotEngine</span></code></a></p></td>
 <td><p>Abstract base class for map plotting.</p></td>
@@ -122,14 +131,14 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="generated/gplately.subduction_convergence.html" class="btn btn-neutral float-left" title="gplately.subduction_convergence" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="generated/gplately.PlateModel.html" class="btn btn-neutral float-right" title="gplately.PlateModel" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="filters_and_transformers.html" class="btn btn-neutral float-left" title="Filters And Transformers" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="generated/gplately.ContinentContouring.html" class="btn btn-neutral float-right" title="gplately.ContinentContouring" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2023-2025, The University of Sydney.</p>
+    <p>&#169; Copyright 2023-2026, The University of Sydney.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

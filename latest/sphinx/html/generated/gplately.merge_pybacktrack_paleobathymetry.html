@@ -1,0 +1,265 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gplately.merge_pybacktrack_paleobathymetry &mdash; gplately 1.3.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+
+  
+    <link rel="shortcut icon" href="../_static/favicon.ico"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=1f29e9d3"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="gplately.reconstruct_grid" href="gplately.reconstruct_grid.html" />
+    <link rel="prev" title="gplately.add_sediment_to_basement_depth" href="gplately.add_sediment_to_basement_depth.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            gplately
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">User Guide</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../basic_usages.html">Minimal Working Example</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../use_cases.html">Common Use Cases</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../faq.html">Troubleshooting and FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples.html">Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../command_line_interface.html">Command Line Interface (CLI)</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../api.html">Main Classes</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../functions.html">Functions</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="../functions.html#paleobathymetry">Paleobathymetry</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="gplately.generate_paleobathymetry_grids.html">gplately.generate_paleobathymetry_grids</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.age_to_basement_depth.html">gplately.age_to_basement_depth</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.AGE_DEPTH_MODELS.html">gplately.AGE_DEPTH_MODELS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.generate_passive_margin_distance_grids.html">gplately.generate_passive_margin_distance_grids</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.PRESENT_DAY_PASSIVE_MARGINS_FILENAME.html">gplately.PRESENT_DAY_PASSIVE_MARGINS_FILENAME</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.generate_continent_contours.html">gplately.generate_continent_contours</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.generate_passive_margins.html">gplately.generate_passive_margins</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.continent_contouring_buffer_and_gap_ramp.html">gplately.continent_contouring_buffer_and_gap_ramp</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.generate_sediment_thickness_grids.html">gplately.generate_sediment_thickness_grids</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.dutkiewicz_2017_sediment_thickness.html">gplately.dutkiewicz_2017_sediment_thickness</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.DUTKIEWICZ_2017_SEDIMENT_THICKNESS_CONSTANTS.html">gplately.DUTKIEWICZ_2017_SEDIMENT_THICKNESS_CONSTANTS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.sediment_isostatic_correction.html">gplately.sediment_isostatic_correction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gplately.add_sediment_to_basement_depth.html">gplately.add_sediment_to_basement_depth</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">gplately.merge_pybacktrack_paleobathymetry</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#gplately.merge_pybacktrack_paleobathymetry"><code class="docutils literal notranslate"><span class="pre">merge_pybacktrack_paleobathymetry()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../functions.html#reconstruction">Reconstruction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../functions.html#resolve-topologies">Resolve Topologies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../functions.html#colour-maps">Colour Maps</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../functions.html#miscellaneous">Miscellaneous</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../filters_and_transformers.html">Filters And Transformers</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../secondaries.html">Other Classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../plate_models.html">Plate Models</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">gplately</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../functions.html">Functions</a></li>
+      <li class="breadcrumb-item active">gplately.merge_pybacktrack_paleobathymetry</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/generated/gplately.merge_pybacktrack_paleobathymetry.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="gplately-merge-pybacktrack-paleobathymetry">
+<h1>gplately.merge_pybacktrack_paleobathymetry<a class="headerlink" href="#gplately-merge-pybacktrack-paleobathymetry" title="Link to this heading"></a></h1>
+<dl class="py function">
+<dt class="sig sig-object py" id="gplately.merge_pybacktrack_paleobathymetry">
+<span class="sig-prename descclassname"><span class="pre">gplately.</span></span><span class="sig-name descname"><span class="pre">merge_pybacktrack_paleobathymetry</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">output_file_prefix</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">merge_paleobathymetry_filename_format</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rotation_filenames</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">static_polygon_filename</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">present_day_age_grid_filename</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid_spacing_degrees</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">oldest_time</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">youngest_time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time_step</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">age_depth_model</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'gdh1'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">anchor_plate_id</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_all_cpus</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_memory_usage_in_gb</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">richards_table_filename</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decimal_places_in_time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">pybacktrack_kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/gplately/grids/pybacktrack_paleobathymetry.html#merge_pybacktrack_paleobathymetry"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gplately.merge_pybacktrack_paleobathymetry" title="Link to this definition"></a></dt>
+<dd><p>Compute pyBacktrack paleobathymetry and merge in <code class="docutils literal notranslate"><span class="pre">gplately</span></code>’s Steps 1-4 grids.</p>
+<p>A wrapper around <code class="docutils literal notranslate"><span class="pre">pybacktrack.reconstruct_paleo_bathymetry_grids()</span></code>’s merge support,
+using the same plate model / ocean age-depth model / grid settings as Steps 1-4 so the two
+paleobathymetry sources stay aligned.</p>
+<p>pyBacktrack keeps every time’s results in memory until it has done them all – at 0.1
+degrees over 0-100 Ma in 1 Myr steps, about 50 GB – so this calls it on chunks of the
+times that fit <cite>max_memory_usage_in_gb</cite>. Each worker process also needs about 0.3 GB of
+its own, and each call repeats pyBacktrack’s setup (at 0.1 degrees, about two and a half
+minutes plus ten divided between the processes: three to four minutes on 8 or more, over
+twelve on one), so the number of processes (up to <cite>use_all_cpus</cite>) and how the times are
+split between calls are chosen together, as the combination estimated to finish soonest.</p>
+<p>The grids are written by pyBacktrack (through GMT) with longitudes from 0 to 360 and
+32-bit values, where Steps 1-4 write theirs with longitudes from -180 to 180 and 64-bit
+values: the same nodes, labelled differently. <code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.read_netcdf_grid()</span></code> reads
+both onto -180 to 180.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>output_file_prefix</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Passed straight through to pyBacktrack: either a plain path prefix (output files are
+named <code class="docutils literal notranslate"><span class="pre">&lt;output_file_prefix&gt;_&lt;time&gt;.nc</span></code>), or a <a class="reference external" href="https://docs.python.org/3/library/string.html#template-strings">Python Template string</a> containing
+<code class="docutils literal notranslate"><span class="pre">${time}</span></code> (e.g. <code class="docutils literal notranslate"><span class="pre">&quot;output/paleobathymetry_${time}Ma.nc&quot;</span></code>), anywhere in the path.
+pyBacktrack then fills in the time with <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str.format" title="(in Python v3.15)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">str.format()</span></code></a>, so a <code class="docutils literal notranslate"><span class="pre">{</span></code> or <code class="docutils literal notranslate"><span class="pre">}</span></code> that
+is part of the path must be doubled (and, in a template, a <code class="docutils literal notranslate"><span class="pre">$</span></code> too).</p></li>
+<li><p><strong>merge_paleobathymetry_filename_format</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – A Template string containing <code class="docutils literal notranslate"><span class="pre">${time}</span></code> identifying the Steps-1-4 paleobathymetry grid
+for each time – e.g. the <code class="docutils literal notranslate"><span class="pre">paleobathymetry_${time}Ma.nc</span></code> files written by
+<a class="reference internal" href="gplately.generate_paleobathymetry_grids.html#gplately.generate_paleobathymetry_grids" title="gplately.generate_paleobathymetry_grids"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.generate_paleobathymetry_grids()</span></code></a> when given an
+<cite>output_directory</cite>. Braces and <code class="docutils literal notranslate"><span class="pre">$</span></code> as for <cite>output_file_prefix</cite>.</p></li>
+<li><p><strong>rotation_filenames</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#list" title="(in Python v3.15)"><em>list</em></a><em> of </em><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Rotation file path(s). Unlike elsewhere in gplately, this must be filename(s) –
+pyBacktrack builds its own rotation model internally and does not accept an already
+constructed <code class="xref py py-class docutils literal notranslate"><span class="pre">pygplates.RotationModel</span></code>.</p></li>
+<li><p><strong>static_polygon_filename</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – Static polygons, used by pyBacktrack to assign plate IDs to its synthetic drill sites.</p></li>
+<li><p><strong>present_day_age_grid_filename</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a>) – The seafloor-age grid at 0 Ma (regardless of the time range being computed –
+pyBacktrack backtracks from the present day). It must be global, as pyBacktrack’s
+grid of points is (checked here if it is a netCDF file this can read the
+coordinates of).</p></li>
+<li><p><strong>grid_spacing_degrees</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – Should match the <cite>grid_spacing</cite> used for Steps 1-4, so the merge lines up. It must
+divide 180 degrees into a whole number of intervals (to within a millionth, as for
+Steps 1-4, so that 0.01666667 is an arc-minute); pyBacktrack is given the spacing of
+that whole number, so that its grid has the same nodes as theirs, poles included.</p></li>
+<li><p><strong>oldest_time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – Time range (Ma) to compute, inclusive. (Unlike pyBacktrack’s, <cite>oldest_time</cite> has no
+default: the times have to be known to split them between calls.)</p></li>
+<li><p><strong>youngest_time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a>) – Time range (Ma) to compute, inclusive. (Unlike pyBacktrack’s, <cite>oldest_time</cite> has no
+default: the times have to be known to split them between calls.)</p></li>
+<li><p><strong>time_step</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>default: 1</em>) – The spacing (Myr) of the times, from <cite>youngest_time</cite> to <cite>oldest_time</cite>: the times Steps
+1-4 produced grids for, which pyBacktrack generates again from this (its
+<code class="docutils literal notranslate"><span class="pre">time_increment</span></code>). Not the increment Step 2 reconstructs by
+(<a class="reference internal" href="gplately.generate_passive_margin_distance_grids.html#gplately.generate_passive_margin_distance_grids" title="gplately.generate_passive_margin_distance_grids"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.generate_passive_margin_distance_grids()</span></code></a>’s <cite>time_increment</cite>), which is
+usually finer.</p></li>
+<li><p><strong>age_depth_model</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em>, </em><em>default: &quot;gdh1&quot;</em>) – Any of <a class="reference internal" href="gplately.AGE_DEPTH_MODELS.html#gplately.AGE_DEPTH_MODELS" title="gplately.AGE_DEPTH_MODELS"><code class="xref py py-data docutils literal notranslate"><span class="pre">gplately.AGE_DEPTH_MODELS</span></code></a>, or an alias
+<a class="reference internal" href="gplately.age_to_basement_depth.html#gplately.age_to_basement_depth" title="gplately.age_to_basement_depth"><code class="xref py py-func docutils literal notranslate"><span class="pre">gplately.age_to_basement_depth()</span></code></a> accepts. Should match the <cite>age_depth_model</cite>
+used for Steps 1-4: pyBacktrack is given gplately’s own conversion rather than one
+of its built-in models, so whichever is chosen, both sides compute the same depths.
+(pyBacktrack’s <code class="docutils literal notranslate"><span class="pre">CROSBY_2007</span></code> is not <code class="docutils literal notranslate"><span class="pre">&quot;crosby09&quot;</span></code>, differing from it by up to
+218 m, and it has no built-in for <code class="docutils literal notranslate"><span class="pre">&quot;parsons_sclater&quot;</span></code>.)</p></li>
+<li><p><strong>richards_table_filename</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><em>str</em></a><em>, </em><em>optional</em>) – The <code class="docutils literal notranslate"><span class="pre">&quot;rhcw18&quot;</span></code> lookup table, if not the one gplately ships. Should match the one
+used for Steps 1-4, for the same reason.</p></li>
+<li><p><strong>anchor_plate_id</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>default: 0</em>) – Should match the <cite>anchor_plate_id</cite> used for Steps 1-4.</p></li>
+<li><p><strong>use_all_cpus</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><em>bool</em></a><em> or </em><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>default: -2</em>) – The most processes pyBacktrack may use: a number, a negative one counting back from all
+the CPUs (the default, -2, is all but one, as for <cite>nprocs</cite> elsewhere in GPlately);
+<code class="docutils literal notranslate"><span class="pre">True</span></code> for all of them, or <code class="docutils literal notranslate"><span class="pre">False</span></code> for one. Fewer may be used, if that is estimated
+to finish sooner within the memory limit (on a small grid, starting the processes
+takes longer than they save). pyBacktrack runs in a separate (loky) process, started
+for each call: the processes it starts then need no <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">__name__</span> <span class="pre">==</span> <span class="pre">&quot;__main__&quot;:</span></code>
+guard in the calling script, and each call’s memory is given back when it ends.</p></li>
+<li><p><strong>max_memory_usage_in_gb</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><em>float</em></a><em>, </em><em>optional</em>) – The memory (GB) pyBacktrack may use, counting this process’s. Defaults to 75% of the
+memory available (the machine’s, or less if a cgroup or SLURM job limits it).</p></li>
+<li><p><strong>decimal_places_in_time</strong> (<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><em>int</em></a><em>, </em><em>optional</em>) – Decimal places of the reconstruction time in both the output filenames and the
+<code class="docutils literal notranslate"><span class="pre">merge_paleobathymetry_filename_format</span></code> names used to find the Steps 1-4 grids.
+Defaults to 0, reproducing the filenames of the workflow this was ported from. Times
+that are not distinct at this resolution would overwrite each other, so a clash
+raises <cite>ValueError</cite> rather than silently discarding grids – raise this value when
+using a fractional time step. It is the same rule as pyBacktrack’s
+<code class="docutils literal notranslate"><span class="pre">output_file_decimal_places_in_time</span></code>.</p></li>
+<li><p><strong>**pybacktrack_kwargs</strong> – Extra keyword arguments passed to <code class="docutils literal notranslate"><span class="pre">pybacktrack.reconstruct_paleo_bathymetry_grids()</span></code>
+(e.g. to override its bundled
+lithology/topography/sediment-thickness/crustal-thickness data – see its
+docstring). By default pyBacktrack’s own bundled global data is used, as recommended
+by pyBacktrack’s documentation when swapping in a different plate model. Not those
+of its arguments this sets itself from the parameters above (such as
+<code class="docutils literal notranslate"><span class="pre">age_grid_filename</span></code>, <code class="docutils literal notranslate"><span class="pre">ocean_age_to_depth_model</span></code> and
+<code class="docutils literal notranslate"><span class="pre">output_file_decimal_places_in_time</span></code>): those are a <cite>TypeError</cite>. The memory plan
+assumes pyBacktrack’s bundled sediment-thickness grid, which has values at about 70%
+of the points; with another <code class="docutils literal notranslate"><span class="pre">total_sediment_thickness_filename</span></code>, it assumes all of
+them. <code class="docutils literal notranslate"><span class="pre">output_rift_stretching_factor_grid_filename</span></code>, a present-day grid, is
+written by the first call only.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ImportError" title="(in Python v3.15)"><strong>ImportError</strong></a> – If the optional <cite>pybacktrack</cite> package is not installed, or is older than 1.5.</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#TypeError" title="(in Python v3.15)"><strong>TypeError</strong></a> – If <cite>pybacktrack_kwargs</cite> gives an argument this sets itself, or one that
+    <code class="docutils literal notranslate"><span class="pre">pybacktrack.reconstruct_paleo_bathymetry_grids()</span></code> does not have, or <cite>use_all_cpus</cite>
+    is not a bool or an integer.</p></li>
+<li><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> – If <cite>age_depth_model</cite> is not a model gplately knows; <cite>grid_spacing_degrees</cite> is not
+    positive or does not divide 180 degrees; <cite>time_step</cite> is not positive; a time is
+    negative, or <cite>oldest_time</cite> is younger than
+    <cite>youngest_time</cite>; two of the times would have the same filename at
+    <cite>decimal_places_in_time</cite>, or a time would get a different name in one of the calls
+    than it has over the whole range (times on a rounding boundary of
+    <cite>decimal_places_in_time</cite>); <cite>output_file_prefix</cite> or
+    <cite>merge_paleobathymetry_filename_format</cite> has a brace that <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str.format" title="(in Python v3.15)"><code class="xref py py-meth docutils literal notranslate"><span class="pre">str.format()</span></code></a> cannot
+    read, or the latter has no <code class="docutils literal notranslate"><span class="pre">${time}</span></code>; the present-day age grid is not global; or <cite>max_memory_usage_in_gb</cite> is not
+    a positive number.</p></li>
+</ul>
+</dd>
+</dl>
+<p class="rubric">References</p>
+<p>Muller, R.D., Cannon, J., Williams, S. &amp; Dutkiewicz, A. (2018). PyBacktrack 1.0: A tool for
+reconstructing paleobathymetry on oceanic and continental crust. <em>Geochemistry, Geophysics,
+Geosystems</em>, 19, 1898-1909, doi: 10.1029/2017GC007313.</p>
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="gplately.add_sediment_to_basement_depth.html" class="btn btn-neutral float-left" title="gplately.add_sediment_to_basement_depth" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="gplately.reconstruct_grid.html" class="btn btn-neutral float-right" title="gplately.reconstruct_grid" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2026, The University of Sydney.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

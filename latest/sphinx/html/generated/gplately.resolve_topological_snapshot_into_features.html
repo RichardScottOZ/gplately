@@ -6,21 +6,21 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>gplately.resolve_topological_snapshot_into_features &mdash; gplately 2.0.0 documentation</title>
+  <title>gplately.resolve_topological_snapshot_into_features &mdash; gplately 1.3.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
 
   
     <link rel="shortcut icon" href="../_static/favicon.ico"/>
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../_static/documentation_options.js?v=51b770b3"></script>
-      <script src="../_static/doctools.js?v=9bcbadda"></script>
-      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/documentation_options.js?v=1f29e9d3"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="gplately.auxiliary" href="gplately.auxiliary.html" />
+    <link rel="next" title="gplately.plot.get_age_grid_cmap" href="gplately.plot.get_age_grid_cmap.html" />
     <link rel="prev" title="gplately.resolve_topologies_into_features" href="gplately.resolve_topologies_into_features.html" /> 
 </head>
 
@@ -56,6 +56,7 @@
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="../api.html">Main Classes</a></li>
 <li class="toctree-l1 current"><a class="reference internal" href="../functions.html">Functions</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../functions.html#paleobathymetry">Paleobathymetry</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../functions.html#reconstruction">Reconstruction</a></li>
 <li class="toctree-l2 current"><a class="reference internal" href="../functions.html#resolve-topologies">Resolve Topologies</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="gplately.resolve_topologies.html">gplately.resolve_topologies</a></li>
@@ -67,9 +68,11 @@
 </li>
 </ul>
 </li>
+<li class="toctree-l2"><a class="reference internal" href="../functions.html#colour-maps">Colour Maps</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../functions.html#miscellaneous">Miscellaneous</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="../filters_and_transformers.html">Filters And Transformers</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../secondaries.html">Other Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../plate_models.html">Plate Models</a></li>
 </ul>
@@ -103,7 +106,7 @@
 <h1>gplately.resolve_topological_snapshot_into_features<a class="headerlink" href="#gplately-resolve-topological-snapshot-into-features" title="Link to this heading"></a></h1>
 <dl class="py function">
 <dt class="sig sig-object py" id="gplately.resolve_topological_snapshot_into_features">
-<span class="sig-prename descclassname"><span class="pre">gplately.</span></span><span class="sig-name descname"><span class="pre">resolve_topological_snapshot_into_features</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">topological_snapshot</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">TopologicalSnapshot</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">transform_segment_deviation_in_radians</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.2217304763960306</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resolve_topology_types</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/library/functions.html#int" title="(in Python v3.14)"><span class="pre">int</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">6</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/gplately/ptt/resolve_topologies.html#resolve_topological_snapshot_into_features"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gplately.resolve_topological_snapshot_into_features" title="Link to this definition"></a></dt>
+<span class="sig-prename descclassname"><span class="pre">gplately.</span></span><span class="sig-name descname"><span class="pre">resolve_topological_snapshot_into_features</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">topological_snapshot</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">TopologicalSnapshot</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">transform_segment_deviation_in_radians</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.2217304763960306</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resolve_topology_types</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">6</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/gplately/ptt/resolve_topologies.html#resolve_topological_snapshot_into_features"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#gplately.resolve_topological_snapshot_into_features" title="Link to this definition"></a></dt>
 <dd><p>From the specified topological snapshot, return resolved topologies and their boundary sections as subduction zones,
 mid-ocean ridges (ridge/transform) and others (not subduction zones or mid-ocean ridges).</p>
 <dl class="field-list simple">
@@ -146,13 +149,13 @@ avoids resolving topologies again (the topological snapshot already contains res
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="gplately.resolve_topologies_into_features.html" class="btn btn-neutral float-left" title="gplately.resolve_topologies_into_features" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="gplately.auxiliary.html" class="btn btn-neutral float-right" title="gplately.auxiliary" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="gplately.plot.get_age_grid_cmap.html" class="btn btn-neutral float-right" title="gplately.plot.get_age_grid_cmap" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2023-2025, The University of Sydney.</p>
+    <p>&#169; Copyright 2023-2026, The University of Sydney.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

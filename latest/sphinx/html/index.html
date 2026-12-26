@@ -6,17 +6,17 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GPlately v2.0.0 Documentation &mdash; gplately 2.0.0 documentation</title>
+  <title>GPlately 1.3.0.post464+git.552f1f32 Documentation &mdash; gplately 1.3.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
     <link rel="shortcut icon" href="_static/favicon.ico"/>
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=51b770b3"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/documentation_options.js?v=1f29e9d3"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -55,6 +55,7 @@
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="api.html">Main Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="functions.html">Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="filters_and_transformers.html">Filters And Transformers</a></li>
 <li class="toctree-l1"><a class="reference internal" href="secondaries.html">Other Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="plate_models.html">Plate Models</a></li>
 </ul>
@@ -73,7 +74,7 @@
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
       <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
-      <li class="breadcrumb-item active">GPlately v2.0.0 Documentation</li>
+      <li class="breadcrumb-item active">GPlately 1.3.0.post464+git.552f1f32 Documentation</li>
       <li class="wy-breadcrumbs-aside">
             <a href="_sources/index.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -83,8 +84,8 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
              
-  <section id="gplately-v2-0-0-documentation">
-<h1>GPlately v2.0.0 Documentation<a class="headerlink" href="#gplately-v2-0-0-documentation" title="Link to this heading"></a></h1>
+  <section id="gplately-version-documentation">
+<h1>GPlately 1.3.0.post464+git.552f1f32 Documentation<a class="headerlink" href="#gplately-version-documentation" title="Link to this heading"></a></h1>
 <p><a class="reference external" href="https://github.com/GPlates/gplately">GPlately</a> was created to accelerate spatio-temporal data analysis by leveraging <a class="reference external" href="https://www.gplates.org/docs/pygplates/">pyGPlates</a> within a simplified Python interface.
 This object-oriented package enables the reconstruction of data through deep geologic time (such as points, lines, polygons, and rasters),
 the interrogation of plate kinematic information (plate velocities and rates of subduction and seafloor spreading),
@@ -98,9 +99,10 @@ and more to help you get started with plate reconstructions.</p>
 <p class="caption" role="heading"><span class="caption-text">User Guide</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="installation.html">Installation</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="installation.html#use-conda-recommended">Use Conda (recommended)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="installation.html#use-micromamba-or-conda-recommended">Use Micromamba or Conda (recommended)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="installation.html#use-pip">Use Pip</a></li>
 <li class="toctree-l2"><a class="reference internal" href="installation.html#use-docker">Use Docker</a></li>
+<li class="toctree-l2"><a class="reference internal" href="installation.html#install-from-source-code">Install from source code</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="basic_usages.html">Minimal Working Example</a><ul>
@@ -114,7 +116,7 @@ and more to help you get started with plate reconstructions.</p>
 <li class="toctree-l2"><a class="reference internal" href="use_cases.html#points">Points</a></li>
 <li class="toctree-l2"><a class="reference internal" href="use_cases.html#raster">Raster</a></li>
 <li class="toctree-l2"><a class="reference internal" href="use_cases.html#plottopologies">PlotTopologies</a></li>
-<li class="toctree-l2"><a class="reference internal" href="use_cases.html#seafloorgrid">SeafloorGrid</a></li>
+<li class="toctree-l2"><a class="reference internal" href="use_cases.html#topologyseafloorgrid">TopologySeafloorGrid</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="faq.html">Troubleshooting and FAQ</a><ul>
@@ -123,26 +125,34 @@ and more to help you get started with plate reconstructions.</p>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="examples.html">Examples</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#workflows">Workflows</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples.html#basics">Basics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#workflows">Workflows</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="command_line_interface.html">Command Line Interface (CLI)</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#list">list</a></li>
 <li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#combine">combine</a></li>
 <li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#filter">filter</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#reset-feature-type">reset_feature_type</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#reset-feature-type-rft">reset-feature-type (rft)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#agegrid-ag">agegrid (ag)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#fix-crossovers">fix_crossovers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#remove-rotations">remove_rotations</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#cleanup-topologies">cleanup_topologies</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#convert-xy-to-gplates">convert_xy_to_gplates</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#diagnose-rotations">diagnose_rotations</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#resolve-topologies">resolve_topologies</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#rotation-tools">rotation_tools</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#separate-ridge-transform-segments">separate_ridge_transform_segments</a></li>
-<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#subduction-convergence">subduction_convergence</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#paleobathymetry-pb">paleobathymetry (pb)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#generate-distance-grids-gdg">generate-distance-grids (gdg)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#generate-sediment-grids-gsg">generate-sediment-grids (gsg)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#generate-passive-margins-gpm">generate-passive-margins (gpm)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#generate-continent-contours-gcont">generate-continent-contours (gcont)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#fix-crossovers-fc">fix-crossovers (fc)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#remove-rotations-rr">remove-rotations (rr)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#cleanup-topologies-ct">cleanup-topologies (ct)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#convert-xy-to-gplates-cxg">convert-xy-to-gplates (cxg)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#diagnose-rotations-dr">diagnose-rotations (dr)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#resolve-topologies-rt">resolve-topologies (rt)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#rotation-tools-rots">rotation-tools (rots)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#separate-ridge-transform-segments-srts">separate-ridge-transform-segments (srts)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#subduction-convergence-sc">subduction-convergence (sc)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#ridge-spreading-rate-rsr">ridge-spreading-rate (rsr)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#gpmdb">gpmdb</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#rotate-grid-rtg">rotate-grid (rtg)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="command_line_interface.html#get-cli-config-example-gcce">get-cli-config-example (gcce)</a></li>
 </ul>
 </li>
 </ul>
@@ -156,16 +166,26 @@ and more to help you get started with plate reconstructions.</p>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.Points.html">gplately.Points</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.Raster.html">gplately.Raster</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.PlotTopologies.html">gplately.PlotTopologies</a></li>
-<li class="toctree-l2"><a class="reference internal" href="generated/gplately.SeafloorGrid.html">gplately.SeafloorGrid</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/gplately.TopologySeafloorGrid.html">gplately.TopologySeafloorGrid</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/gplately.IsochronSeafloorGrid.html">gplately.IsochronSeafloorGrid</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="functions.html">Functions</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#paleobathymetry">Paleobathymetry</a></li>
 <li class="toctree-l2"><a class="reference internal" href="functions.html#reconstruction">Reconstruction</a></li>
 <li class="toctree-l2"><a class="reference internal" href="functions.html#resolve-topologies">Resolve Topologies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#colour-maps">Colour Maps</a></li>
 <li class="toctree-l2"><a class="reference internal" href="functions.html#miscellaneous">Miscellaneous</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="filters_and_transformers.html">Filters And Transformers</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="filters_and_transformers.html#feature-filters">Feature Filters</a></li>
+<li class="toctree-l2"><a class="reference internal" href="filters_and_transformers.html#feature-transformers">Feature Transformers</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="secondaries.html">Other Classes</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="generated/gplately.ContinentContouring.html">gplately.ContinentContouring</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generated/gplately.ContouredContinent.html">gplately.ContouredContinent</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.PlateModel.html">gplately.PlateModel</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.PlateModelManager.html">gplately.PlateModelManager</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generated/gplately.PresentDayRasterManager.html">gplately.PresentDayRasterManager</a></li>
@@ -195,7 +215,7 @@ and more to help you get started with plate reconstructions.</p>
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2023-2025, The University of Sydney.</p>
+    <p>&#169; Copyright 2023-2026, The University of Sydney.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
